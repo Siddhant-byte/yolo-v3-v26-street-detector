@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# Model weights & training runs (DO NOT COMMIT)
+weights/*.weights
+weights/*.pt
+weights/*.onnx
+*.pt
+*.weights
+runs/
+
+# Local data / uploads / caches
+data/
+uploads/
+*.tmp
+.pytest_cache/
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
