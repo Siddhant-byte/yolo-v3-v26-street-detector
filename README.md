@@ -3,6 +3,7 @@
 Group AI/ML project comparing legacy **YOLOv3** with modern **Ultralytics YOLO26** (`n/s/m/l/x`) on street-scene object detection using **Transfer Learning** (COCO-pretrained weights).
 
 - **Docs reference:** [Ultralytics YOLO26](https://docs.ultralytics.com/models/yolo26)
+- **Start here (new members):** [ONBOARDING.md](ONBOARDING.md)
 - **Team guide:** [PROJECT_LEAD_GUIDE.md](PROJECT_LEAD_GUIDE.md)
 - **Contribution rules:** [CONTRIBUTING.md](CONTRIBUTING.md)
 
@@ -10,7 +11,7 @@ Group AI/ML project comparing legacy **YOLOv3** with modern **Ultralytics YOLO26
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/<your-username>/yolo-v3-v26-street-detector.git
+git clone https://github.com/Siddhant-byte/yolo-v3-v26-street-detector.git
 cd yolo-v3-v26-street-detector
 
 # 2. Create & activate virtual environment
